@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: CCK_Mail
+  mail:
+    email: {your_email}
+    password: {your_smtp_password}
+    api-keys:
+      - {your_apikeys}
+      - {your_apikeys}
