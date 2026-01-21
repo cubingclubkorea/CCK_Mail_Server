@@ -9,7 +9,7 @@ jar {
 }
 
 group = 'com.cubingclub.mail'
-version = '0.0.1-SNAPSHOT'
+version = '1.0.0'
 description = 'Cubingclub Mail server'
 
 java {
