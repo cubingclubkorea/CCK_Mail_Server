@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: CCK_Mail
+  mail:
+    email: ${MAIL_EMAIL}
+    password: ${MAIL_PASSWORD}
+    api-keys: ${MAIL_API_KEYS}
